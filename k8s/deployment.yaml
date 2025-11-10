@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: app
-        image: YOUR_DOCKERHUB_USERNAME/gitops-app:latest
+        image: fdzak01/gitops-app:latest
         ports:
         - containerPort: 3000
         env:
